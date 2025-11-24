@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>All Products</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    body {
+      font-family: sans-serif;
+      background: #fff;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #ff6ba3;
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 32px;
+    }
+    .all-products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+      padding: 50px 20px;
+    }
+    .product-card {
+      background: #fff;
+      border: 1px solid #eee;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+    .product-card img {
+      width: 100%;
+      border-radius: 8px;
+      margin-bottom: 15px;
+    }
+    .product-card h3 {
+      font-size: 18px;
+      margin: 10px 0 5px;
+    }
+    .product-card p {
+      color: #444;
+      margin-bottom: 15px;
+    }
+    .product-card button {
+      background-color: #ff6ba3;
+      color: #fff;
+      border: none;
+      padding: 10px 25px;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+    .product-card button:hover {
+      background-color: #e0558d;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>All Products</h1>
+  </header>
+
+  <section class="all-products">
+    <div class="product-card">
+      <img src="./images/product1.avif" alt="Product 1">
+      <h3>Rose Face Cream</h3>
+      <p>$25.00</p>
+      <button>Buy Now</button>
+    </div>
+    <div class="product-card">
+      <img src="./images/product2.webp" alt="Product 2">
+      <h3>Glow Serum</h3>
+      <p>$30.00</p>
+      <button>Buy Now</button>
+    </div>
+    <div class="product-card">
+      <img src="./images/product3.webp" alt="Product 3">
+      <h3>Hydrating Toner</h3>
+      <p>$18.00</p>
+      <button>Buy Now</button>
+    </div>
+    <div class="product-card">
+      <img src="./images/product4.webp" alt="Product 4">
+      <h3>Vitamin C Cream</h3>
+      <p>$35.00</p>
+      <button>Buy Now</button>
+    </div>
+    <div class="product-card">
+      <img src="./images/product5.jpg" alt="Product 5">
+      <h3>Eye Lift Gel</h3>
+      <p>$28.00</p>
+      <button>Buy Now</button>
+    </div>
+    <div class="product-card">
+      <img src="./images/product6.webp" alt="Product 6">
+      <h3>Organic Lip Balm</h3>
+      <p>$12.00</p>
+      <button>Buy Now</button>
+    </div>
+    <div class="product-card">
+      <img src="./images/product7.jpg" alt="Product 7">
+      <h3>Herbal Face Mask</h3>
+      <p>$20.00</p>
+      <button>Buy Now</button>
+    </div>
+    <div class="product-card">
+      <img src="./images/product8.webp" alt="Product 8">
+      <h3>Moisturizing Lotion</h3>
+      <p>$22.00</p>
+      <button>Buy Now</button>
+    </div>
+    <div class="product-card">
+      <img src="./images/product9.jpg" alt="Product 9">
+      <h3>Sunscreen SPF50</h3>
+      <p>$27.00</p>
+      <button>Buy Now</button>
+    </div>
+    <div class="product-card">
+      <img src="./images/product10.JPEG" alt="Product 10">
+      <h3>Night Repair Cream</h3>
+      <p>$38.00</p>
+      <button>Buy Now</button>
+    </div>
+    <div class="product-card">
+      <img src="./images/product11.webp" alt="Product 11">
+      <h3>Aloe Vera Gel</h3>
+      <p>$15.00</p>
+      <button>Buy Now</button>
+    </div>
+    <div class="product-card">
+      <img src="./images/product12.webp" alt="Product 12">
+      <h3>Body Scrub</h3>
+      <p>$19.00</p>
+      <button>Buy Now</button>
+    </div>
+  </section>
+
+</body>
+</html>
